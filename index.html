@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D0E12" media="(prefers-color-scheme: dark)">
+<title>西译快讯</title>
+<style>
+  :root {
+    --paper:#f5f5f7; --surface:#fff; --ink:#111216; --muted:#8a8f9a;
+    --line:rgba(17,18,22,.08); --accent:#4c66ed;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --paper:#0d0e12; --surface:#181a20; --ink:#f2f3f7; --muted:#8e939e; --line:rgba(255,255,255,.09); }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:-apple-system, system-ui, "PingFang SC", sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap { max-width:560px; margin:0 auto; padding:22px 16px 60px; }
+  header h1 { font-size:24px; margin:0 0 4px; letter-spacing:-.01em; }
+  header p { margin:0; font-size:12px; color:var(--muted); }
+  .search { position:sticky; top:0; z-index:5; padding:12px 0 8px; background:var(--paper); }
+  .search input {
+    width:100%; height:42px; padding:0 14px; font-size:15px;
+    border:0; border-radius:12px; background:var(--surface); color:var(--ink);
+    outline:none; box-shadow:0 1px 2px rgba(0,0,0,.04);
+  }
+  .search input::placeholder { color:var(--muted); }
+  .stat { font-size:11px; color:var(--muted); margin:0 2px; height:16px; }
+  .day { margin-top:16px; }
+  .day h2 { display:flex; align-items:baseline; gap:8px; font-size:13px; margin:0 0 8px; color:var(--muted); font-weight:600; }
+  .day h2 em { font-style:normal; font-weight:400; font-size:11px; }
+  .item { display:flex; gap:10px; align-items:flex-start; padding:12px 14px; margin-bottom:8px; background:var(--surface); border-radius:14px; text-decoration:none; color:inherit; }
+  .item:active { opacity:.7; }
+  .tag { flex:0 0 auto; margin-top:1px; font-size:10px; padding:2px 6px; border-radius:6px; color:var(--tone); background:color-mix(in srgb, var(--tone) 12%, transparent); white-space:nowrap; }
+  .body { display:flex; flex-direction:column; gap:3px; min-width:0; }
+  .title { font-size:14.5px; line-height:1.45; }
+  .sum { font-size:12px; line-height:1.5; color:var(--muted); }
+  .empty { color:var(--muted); font-size:13px; padding:20px 0; }
+  footer { margin-top:32px; font-size:11px; color:var(--muted); line-height:1.7; }
+  footer a { color:var(--accent); text-decoration:none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>西译快讯</h1>
+    <p>学校官网、教务处、学生处的公开信息 · 更新于 11/30, 21:44 · 共 56 条</p>
+  </header>
+
+  <div class="search">
+    <input id="q" type="search" placeholder="搜：补考、转专业、奖学金、招聘…" autocomplete="off">
+    <p class="stat" id="stat"></p>
+  </div>
+
+  <div id="list">
+    
+  <section class="day">
+    <h2><span>今天</span><em>2 条</em></h2>
+    <a class="item" href="https://jwc.xafy.edu.cn/info/1851/44634.htm" target="_blank" rel="noopener"
+        data-k="关于组织参加卓越工程师文化大讲堂的通知 " data-s="jwc">
+        <span class="tag" style="--tone:#21997F">教务处</span>
+        <span class="body">
+          <span class="title">关于组织参加卓越工程师文化大讲堂的通知</span>
+          
+        </span>
+      </a><a class="item" href="https://jwc.xafy.edu.cn/info/1851/44644.htm" target="_blank" rel="noopener"
+        data-k="西安翻译学院教学质量监测周报13周5期 " data-s="jwc">
+        <span class="tag" style="--tone:#21997F">教务处</span>
+        <span class="body">
+          <span class="title">西安翻译学院教学质量监测周报13周5期</span>
+          
+        </span>
+      </a>
+  </section>
+
+  <section class="day">
+    <h2><span>11 月 27 日</span><em>5 条</em></h2>
+    <a class="item" href="http://www.xafy.edu.cn/info/1090/246491.htm" target="_blank" rel="noopener"
+        data-k="“文韵织光 艺启新章”人文与艺术学部文艺晚会顺利举办 为营造积极向上的校园文化氛围，全方位展现学部学生的朝气与风采，11月26日晚，“文韵织光 艺启新章”人文与艺术学部文艺晚会正式落下帷幕。西安翻译学院校长、人文与艺术学部部长罗云，副校长郭炜，党委办公室主任刘轶，党委组织部、党委宣传部（党委统战部）部长李雪莹，安全保卫中心主任张金鹏到场出席。各二级学部（院）团委书记及部分师生代表一同参与活动。 晚会伊始，先播放了学部主题宣传片，从多个维度展现了学部的" data-s="news">
+        <span class="tag" style="--tone:#4C66ED">西译新闻</span>
+        <span class="body">
+          <span class="title">“文韵织光 艺启新章”人文与艺术学部文艺晚会顺利举办</span>
+          <span class="sum">为营造积极向上的校园文化氛围，全方位展现学部学生的朝气与风采，11月26日晚，“文韵织光 艺启新章”人文与艺术学部文艺晚会正式落下帷幕。西安…</span>
+        </span>
+      </a><a class="item" href="http://www.xafy.edu.cn/info/1090/246481.htm" target="_blank" rel="noopener"
+        data-k="产教融合启新局 校企共育促就业：经济与管理学部德才优选人才发展工作室顺... 为深入推进产教融合，推动教育链、人才链与产业链、创新链有效衔接，促进学生高质量就业，11月25日下午，西安翻译学院经济与管理学部举行德才优选人才发展工作室揭牌暨就业面试公益问诊活动。陕西德才优选人才测评有限公司副总经理刘婷、人才测评部部长兼总助马利英、产教融合负责人韩笑，副校长、经济与管理学部部长王利晓及学部相关负责人、人力资源管理专业教师代表参加活动。活动由人力资源管理教研室主任王雅楠主持。 活" data-s="news">
+        <span class="tag" style="--tone:#4C66ED">西译新闻</span>
+        <span class="body">
+          <span class="title">产教融合启新局 校企共育促就业：经济与管理学部德才优选人才发展工作室顺...</span>
+          <span class="sum">为深入推进产教融合，推动教育链、人才链与产业链、创新链有效衔接，促进学生高质量就业，11月25日下午，西安翻译学院经济与管理学部举行德才优选…</span>
+        </span>
+      </a><a class="item" href="https://jwc.xafy.edu.cn/info/1831/44594.htm" target="_blank" rel="noopener"
+        data-k="关于2026年第二批微专业校级立项项目的公示 " data-s="jwc">
+        <span class="tag" style="--tone:#21997F">教务处</span>
+        <span class="body">
+          <span class="title">关于2026年第二批微专业校级立项项目的公示</span>
+          
+        </span>
+      </a><a class="item" href="https://jwc.xafy.edu.cn/info/1861/44564.htm" target="_blank" rel="noopener"
+        data-k="关于开展2026-2027学年第一学期“实践教学活动周”的通知 附件【 附件1 西安翻译学院校级实践教学活动周教学活动开课方案.pdf 】已下载 次 附件【 附件2 实践教学活动周开课计划表.xlsx 】已下载 次 附件【 附件3 实践教学活动周开课统计表.xlsx 】已下载 次" data-s="jwc">
+        <span class="tag" style="--tone:#21997F">教务处</span>
+        <span class="body">
+          <span class="title">关于开展2026-2027学年第一学期“实践教学活动周”的通知</span>
+          <span class="sum">附件【 附件1 西安翻译学院校级实践教学活动周教学活动开课方案.pdf 】已下载 次 附件【 附件2 实践教学活动周开课计划表.xlsx 】…</span>
+        </span>
+      </a><a class="item" href="https://jwc.xafy.edu.cn/info/1831/44184.htm" target="_blank" rel="noopener"
+        data-k="关于开展2026年教育教学改革研究项目中期检查工作的通知 附件【 附件2：西安翻译学院2025年度省级教改项目立项名单.docx 】已下载 次 附件【 附件3：陕西高等教育教学改革研究项目中期检查报告.doc 】已下载 次 附件【 .pdf 】已下载 次 附件【 附件3：西安翻译学院教育教改项目中期检查报告.doc 】已下载 次" data-s="jwc">
+        <span class="tag" style="--tone:#21997F">教务处</span>
+        <span class="body">
+          <span class="title">关于开展2026年教育教学改革研究项目中期检查工作的通知</span>
+          <span class="sum">附件【 附件2：西安翻译学院2025年度省级教改项目立项名单.docx 】已下载 次 附件【 附件3：陕西高等教育教学改革研究项目中期检查报…</span>
+        </span>
+      </a>
+  </section>
+
+  <section class="day">
+    <h2><span>11 月 26 日</span><em>1 条</em></h2>
+    <a class="item" href="http://www.xafy.edu.cn/info/1090/246461.htm" target="_blank" rel="noopener"
+        data-k="西安翻译学院举办第四届体适能大赛 11月25日下午，。副校长、健康与体育学部部长武忠远受邀出席。各二级学部（院）参赛代表队参加活动。 赛前，各参赛队伍完成集结，公共体育教学中心主任李杰宣读赛会须知并介绍赛事相关安排，教师胡晓波带领全体运动员开展热身操活动。随后，引导员组织参赛选手分为6组前往检录处，按顺序开展各项目比赛。 本次大赛设置个人、集体两大类别项目，涵盖引体向上、仰卧起坐、立定跳远、50米跑、实心球、个人跳绳与集体跳绳等内" data-s="news">
+        <span class="tag" style="--tone:#4C66ED">西译新闻</span>
+        <span class="body">
+          <span class="title">西安翻译学院举办第四届体适能大赛</span>
+          <span class="sum">11月25日下午，。副校长、健康与体育学部部长武忠远受邀出席。各二级学部（院）参赛代表队参加活动。 赛前，各参赛队伍完成集结，公共体育教学中…</span>
+        </span>
+      </a>
+  </section>
+
+  <section class="day">
+    <h2><span>11 月 25 日</span><em>5 条</em></h2>
+    <a class="item" href="https://jwc.xafy.edu.cn/info/1861/44204.htm" target="_blank" rel="noopener"
+        data-k="关于公布2025-2026学年“实践教学活动周”获奖名单的通知 " data-s="jwc">
+        <span class="tag" style="--tone:#21997F">教务处</span>
+        <span class="body">
+          <span class="title">关于公布2025-2026学年“实践教学活动周”获奖名单的通知</span>
+          
+        </span>
+      </a><a class="item" href="http://www.xafy.edu.cn/info/1090/246451.htm" target="_blank" rel="noopener"
+        data-k="喜报|西译学子在“一带一路”暨金砖国家技能发展与技术创新大赛总决赛中斩... 11月20日至22日，2026“一带一路”暨金砖国家技能发展与技术创新大赛之第二届建筑智能化创新技能应用赛项（brics2026-st-015）决赛在重庆工贸职业技术学院举行。该赛项由中国发明协会、教育部中外人文交流中心等联合主办，广联达科技股份有限公司提供技术支持。决赛设智慧设计、设备实操、方案汇报三个模块。西安翻译学院两支晋级队伍双双获得三等奖。 在线上选拔赛环节，共有315所院校、778支队" data-s="news">
+        <span class="tag" style="--tone:#4C66ED">西译新闻</span>
+        <span class="body">
+          <span class="title">喜报|西译学子在“一带一路”暨金砖国家技能发展与技术创新大赛总决赛中斩...</span>
+          <span class="sum">11月20日至22日，2026“一带一路”暨金砖国家技能发展与技术创新大赛之第二届建筑智能化创新技能应用赛项（BRICS2026-ST-01…</span>
+        </span>
+      </a><a class="item" href="https://xgb.xafy.edu.cn/info/1141/9981.htm" target="_blank" rel="noopener"
+        data-k="深耕朋辈力量，守护青春心灵｜心理骨干专题讲座系列开讲啦 青春成长路上，总会遇见迷茫、焦虑与情绪波动，而扎根在班级、宿舍里的心理骨干，是校园心理健康工作中最贴近同学们的 “ 心灵哨兵 ” 。为进一步建强我校心理委员、宿舍心理信息员、楼层长、大学生心理协会成员等骨干队伍，持续织密、织牢校园心理健康防护网络，学生服务管理中心（心理中心）将组织开展心理骨干系统培训系列专题讲座，为朋辈助人者充电赋能。 心理骨干是学校心理育人体系的基层支点，是连接广大同学与专业心" data-s="xgb">
+        <span class="tag" style="--tone:#E66B3D">学生处</span>
+        <span class="body">
+          <span class="title">深耕朋辈力量，守护青春心灵｜心理骨干专题讲座系列开讲啦</span>
+          <span class="sum">青春成长路上，总会遇见迷茫、焦虑与情绪波动，而扎根在班级、宿舍里的心理骨干，是校园心理健康工作中最贴近同学们的 “ 心灵哨兵 ” 。为进一步…</span>
+        </span>
+      </a><a class="item" href="http://www.xafy.edu.cn/info/1090/246441.htm" target="_blank" rel="noopener"
+        data-k="西安翻译学院健康与体育学部与康璞基石共建实验室单位 校企携手打通大健康... 11月24日，西安翻译学院健康与体育学部与康璞基石（陕西）健康生命科技有限公司&quot;实验室共建单位&quot;授牌仪式在咸阳高新区康璞基石举行。西安翻译学院副校长、健康与体育学部部长武忠远，副校长、经济与管理学部部长王利晓，科研发展中心主任张莹，健康与体育学部副部长蒋啸及学部科研骨干、综合办人员出席。康璞基石总经理付子祯、副总经理高雷及科创部、人事部相关负责人参加仪式。 仪式前，与会人员参观了康璞基石实验平台。" data-s="news">
+        <span class="tag" style="--tone:#4C66ED">西译新闻</span>
+        <span class="body">
+          <span class="title">西安翻译学院健康与体育学部与康璞基石共建实验室单位 校企携手打通大健康...</span>
+          <span class="sum">11月24日，西安翻译学院健康与体育学部与康璞基石（陕西）健康生命科技有限公司&quot;实验室共建单位&quot;授牌仪式在咸阳高新区康璞基石举行。西安翻译学…</span>
+        </span>
+      </a><a class="item" href="https://jwc.xafy.edu.cn/info/1851/44524.htm" target="_blank" rel="noopener"
+        data-k="西安翻译学院教学质量监测周报12周4期 " data-s="jwc">
+        <span class="tag" style="--tone:#21997F">教务处</span>
+        <span class="body">
+          <span class="title">西安翻译学院教学质量监测周报12周4期</span>
+          
+        </span>
+      </a>
+  </section>
+
+  <section class="day">
+    <h2><span>11 月 24 日</span><em>2 条</em></h2>
+    <a class="item" href="http://www.xafy.edu.cn/info/1090/246411.htm" target="_blank" rel="noopener"
+        data-k="2026年秋季俄罗斯世界文明大学汉语游学团顺利结营 11月20日上午，2026年秋季俄罗斯世界文明大学汉语游学团结营仪式在我校国际交流学院举行。副校长郭炜、国际交流与合作中心主任王明明、俄罗斯项目负责人周瑞、留学生课程负责老师邓晶及俄罗斯世界文明大学国际关系系主任肖罗霍娃·斯维特兰娜共同出席了本次活动。 郭炜代表西安翻译学院向顺利完成两周学习实践的同学表示祝贺。他表示，希望同学们带着在中国的所见所闻、所思所感，带着双语交流的优势与跨文化沟通的能力，" data-s="news">
+        <span class="tag" style="--tone:#4C66ED">西译新闻</span>
+        <span class="body">
+          <span class="title">2026年秋季俄罗斯世界文明大学汉语游学团顺利结营</span>
+          <span class="sum">11月20日上午，2026年秋季俄罗斯世界文明大学汉语游学团结营仪式在我校国际交流学院举行。副校长郭炜、国际交流与合作中心主任王明明、俄罗斯…</span>
+        </span>
+      </a><a class="item" href="http://www.xafy.edu.cn/info/1090/246401.htm" target="_blank" rel="noopener"
+        data-k="绳起追风，载誉而归：西译学子在2026年陕西省学生跳绳比赛中斩获佳绩 为深化体教融合建设，推进高校体育运动高质量发展，搭建全省学子竞技交流平台，11月21日至22日，由陕西省学生体育协会和陕西省跳绳运动协会主办的2026年陕西省学生跳绳比赛在陕西师范大学（长安校区）上林体育馆正式开赛。本次赛事汇聚全省小学、初中、高中、中等职业学校和普通高等学校的112支参赛队伍、2285名参赛队员，覆盖全学段，竞技强度大、整体水平高，比赛设置单人、双人、三人、四人、集体等花样跳绳项" data-s="news">
+        <span class="tag" style="--tone:#4C66ED">西译新闻</span>
+        <span class="body">
+          <span class="title">绳起追风，载誉而归：西译学子在2026年陕西省学生跳绳比赛中斩获佳绩</span>
+          <span class="sum">为深化体教融合建设，推进高校体育运动高质量发展，搭建全省学子竞技交流平台，11月21日至22日，由陕西省学生体育协会和陕西省跳绳运动协会主办…</span>
+        </span>
+      </a>
+  </section>
+
+  <section class="day">
+    <h2><span>11 月 23 日</span><em>6 条</em></h2>
+    <a class="item" href="https://jwc.xafy.edu.cn/info/1841/44504.htm" target="_blank" rel="noopener"
+        data-k="2026年11月学生证补办通知 " data-s="jwc">
+        <span class="tag" style="--tone:#21997F">教务处</span>
+        <span class="body">
+          <span class="title">2026年11月学生证补办通知</span>
+          
+        </span>
+      </a><a class="item" href="https://xgb.xafy.edu.cn/info/1191/9971.htm" target="_blank" rel="noopener"
+        data-k="一场关于“时间”的育人革命：西译早晚自习改革从“管住时段”走向“经营成长” 时间，是大学里最公平也最容易被虚掷的资源。当不少高校仍在为“早晚自习该不该保留”“如何防止学生人到心不到”而纠结时，西安翻译学院已经跳出这一表层争论，把早晚自习改革推向了一个更深层的命题：一间教室里的九十分钟，究竟是在“看管”学生，还是在“经营”成长？ 2026年秋季学期以来，随着《关于进一步优化早读与晚自习组织工作的通知》落地，西译各学部（院）的“一院一策”并非简单的课程表调整，而是一场指向育人" data-s="xgb">
+        <span class="tag" style="--tone:#E66B3D">学生处</span>
+        <span class="body">
+          <span class="title">一场关于“时间”的育人革命：西译早晚自习改革从“管住时段”走向“经营成长”</span>
+          <span class="sum">时间，是大学里最公平也最容易被虚掷的资源。当不少高校仍在为“早晚自习该不该保留”“如何防止学生人到心不到”而纠结时，西安翻译学院已经跳出这一…</span>
+        </span>
+      </a><a class="item" href="https://jwc.xafy.edu.cn/info/1841/44284.htm" target="_blank" rel="noopener"
+        data-k="关于2026-2027学年第二学期课程学分转换工作的通知 " data-s="jwc">
+        <span class="tag" style="--tone:#21997F">教务处</span>
+        <span class="body">
+          <span class="title">关于2026-2027学年第二学期课程学分转换工作的通知</span>
+          
+        </span>
+      </a><a class="item" href="https://jwc.xafy.edu.cn/info/1841/44494.htm" target="_blank" rel="noopener"
+        data-k="关于开展2026级学生转专业工作的通知 " data-s="jwc">
+        <span class="tag" style="--tone:#21997F">教务处</span>
+        <span class="body">
+          <span class="title">关于开展2026级学生转专业工作的通知</span>
+          
+        </span>
+      </a><a class="item" href="https://jwc.xafy.edu.cn/info/1851/44484.htm" target="_blank" rel="noopener"
+        data-k="关于第七届陕西本科高校教师教学创新大赛校内评选结果的公示 " data-s="jwc">
+        <span class="tag" style="--tone:#21997F">教务处</span>
+        <span class="body">
+          <span class="title">关于第七届陕西本科高校教师教学创新大赛校内评选结果的公示</span>
+          
+        </span>
+      </a><a class="item" href="http://www.xafy.edu.cn/info/1090/246371.htm" target="_blank" rel="noopener"
+        data-k="陕西师范大学国际商学院与西安翻译学院经济与管理学部开展党委理论学习中... 为深入学习贯彻党的二十届五中全会精神，深化校际党建交流互鉴，推动理论学习落地见效。11月19日下午，陕西师范大学国际商学院与西安翻译学院经济与管理学部党委理论学习中心组开展联学活动。活动采用线上线下相结合形式，两院党委理论学习中心组成员参会，会议由陕西师范大学国际商学院党委书记思培峰主持。 会议以学习贯彻党的二十届五中全会精神，围绕“推进全面从严治党、夯实党建根基、助推学校高质量发展”为主题。会上" data-s="news">
+        <span class="tag" style="--tone:#4C66ED">西译新闻</span>
+        <span class="body">
+          <span class="title">陕西师范大学国际商学院与西安翻译学院经济与管理学部开展党委理论学习中...</span>
+          <span class="sum">为深入学习贯彻党的二十届五中全会精神，深化校际党建交流互鉴，推动理论学习落地见效。11月19日下午，陕西师范大学国际商学院与西安翻译学院经济…</span>
+        </span>
+      </a>
+  </section>
+
+  <section class="day">
+    <h2><span>11 月 20 日</span><em>3 条</em></h2>
+    <a class="item" href="https://jwc.xafy.edu.cn/info/1851/44434.htm" target="_blank" rel="noopener"
+        data-k="关于开展 2026 年第五期教师教学技能工作坊（isw）的通知 " data-s="jwc">
+        <span class="tag" style="--tone:#21997F">教务处</span>
+        <span class="body">
+          <span class="title">关于开展 2026 年第五期教师教学技能工作坊（ISW）的通知</span>
+          
+        </span>
+      </a><a class="item" href="http://www.xafy.edu.cn/info/1090/246341.htm" target="_blank" rel="noopener"
+        data-k="医体相融，情系中俄——健康与体育学部举办中俄学子文化交流实践活动 为深化中俄青年人文交往，搭建跨国文化沟通桥梁，11月19日下午，健康与体育学部举办“医体相融，情系中俄”中俄学子文化交流实践活动。综合办主任李国强、第三党支部书记闫丽洁，学部部分教师代表以及26名中俄学子共同参与本次活动，活动由学部团委副书记牛帅主持。 活动伊始，牛帅对俄罗斯学子的到访致以热烈欢迎，从专业建设、特色实践、育人成果等方面介绍健康与体育学部基本概况。他希望以本次实践活动为契机，推动中俄" data-s="news">
+        <span class="tag" style="--tone:#4C66ED">西译新闻</span>
+        <span class="body">
+          <span class="title">医体相融，情系中俄——健康与体育学部举办中俄学子文化交流实践活动</span>
+          <span class="sum">为深化中俄青年人文交往，搭建跨国文化沟通桥梁，11月19日下午，健康与体育学部举办“医体相融，情系中俄”中俄学子文化交流实践活动。综合办主任…</span>
+        </span>
+      </a><a class="item" href="http://www.xafy.edu.cn/info/1090/246361.htm" target="_blank" rel="noopener"
+        data-k="西译开展“赓续长征精神 砥砺奋进前行”教职工健步走活动 为大力弘扬伟大长征精神，深入推进健康中国战略落地见效，11月20日下午，由我校工会主办的“赓续长征精神 砥砺奋进前行”教职工健步走活动启动仪式在一号综合楼前举行。来自各分会六百余名教职工积极报名参加，以沉浸式徒步重温长征历史、感悟奋斗精神，践行“健康第一责任人”理念。 工会主席赵驿梅主持启动仪式。她表示，今天600名西译人整装待发，浩浩荡荡的队伍令人仿佛看到当年长征路上的身影，令人激情满怀。革命的" data-s="news">
+        <span class="tag" style="--tone:#4C66ED">西译新闻</span>
+        <span class="body">
+          <span class="title">西译开展“赓续长征精神 砥砺奋进前行”教职工健步走活动</span>
+          <span class="sum">为大力弘扬伟大长征精神，深入推进健康中国战略落地见效，11月20日下午，由我校工会主办的“赓续长征精神 砥砺奋进前行”教职工健步走活动启动仪…</span>
+        </span>
+      </a>
+  </section>
+
+  <section class="day">
+    <h2><span>11 月 18 日</span><em>2 条</em></h2>
+    <a class="item" href="http://www.xafy.edu.cn/info/1092/246201.htm" target="_blank" rel="noopener"
+        data-k="关于组织2027年全国高等学校英语专业四、八级考试（tem） 报名工作的通知 关于 组织 2027年全国高等学校英语专业四、八级考试（tem） 报名工作的通知 各学 部（ 院 ） ： 根据全国高校外语专业教学测试办公室关于《 2027 年 全国 高等学校英语专业四、八级考试 (tem)报考须知》的相关内容，现就我校报名工作安排如下： 一、考试时间 2027年 英语专业八级考试 (tem8): 2027 年 3 月 20 日 (星期六) 上午8:30开始 （ 考试时长 150" data-s="notice">
+        <span class="tag" style="--tone:#9E5CE0">通知公告</span>
+        <span class="body">
+          <span class="title">关于组织2027年全国高等学校英语专业四、八级考试（TEM） 报名工作的通知</span>
+          <span class="sum">关于 组织 2027年全国高等学校英语专业四、八级考试（TEM） 报名工作的通知 各学 部（ 院 ） ： 根据全国高校外语专业教学测试办公室…</span>
+        </span>
+      </a><a class="item" href="https://jwc.xafy.edu.cn/info/1851/44344.htm" target="_blank" rel="noopener"
+        data-k="西安翻译学院2026—2027学年第一学期第11周教学质量监测周报第3期 " data-s="jwc">
+        <span class="tag" style="--tone:#21997F">教务处</span>
+        <span class="body">
+          <span class="title">西安翻译学院2026—2027学年第一学期第11周教学质量监测周报第3期</span>
+          
+        </span>
+      </a>
+  </section>
+
+  <section class="day">
+    <h2><span>11 月 11 日</span><em>1 条</em></h2>
+    <a class="item" href="https://jwc.xafy.edu.cn/info/1841/44224.htm" target="_blank" rel="noopener"
+        data-k="关于2026年下半年全国计算机等级考试成绩查询及复核通知 " data-s="jwc">
+        <span class="tag" style="--tone:#21997F">教务处</span>
+        <span class="body">
+          <span class="title">关于2026年下半年全国计算机等级考试成绩查询及复核通知</span>
+          
+        </span>
+      </a>
+  </section>
+
+  <section class="day">
+    <h2><span>11 月 10 日</span><em>1 条</em></h2>
+    <a class="item" href="https://jwc.xafy.edu.cn/info/1841/43714.htm" target="_blank" rel="noopener"
+        data-k="2026年10月补办学生证通知 " data-s="jwc">
+        <span class="tag" style="--tone:#21997F">教务处</span>
+        <span class="body">
+          <span class="title">2026年10月补办学生证通知</span>
+          
+        </span>
+      </a>
+  </section>
+
+  <section class="day">
+    <h2><span>11 月 9 日</span><em>2 条</em></h2>
+    <a class="item" href="https://jwc.xafy.edu.cn/info/1861/44034.htm" target="_blank" rel="noopener"
+        data-k="关于公布2025-2026学年“实践教学活动周”获奖名单的公示 " data-s="jwc">
+        <span class="tag" style="--tone:#21997F">教务处</span>
+        <span class="body">
+          <span class="title">关于公布2025-2026学年“实践教学活动周”获奖名单的公示</span>
+          
+        </span>
+      </a><a class="item" href="https://jwc.xafy.edu.cn/info/1831/44164.htm" target="_blank" rel="noopener"
+        data-k="关于开展2026年校级教育教学成果奖申报和评选工作的通知 附件【 附件2 西安翻译学院教育教学成果奖（高等教育类）申报书.docx 】已下载 次 附件【 附件4 教学成果奖附录样例（供参考）.pdf 】已下载 次 附件【 附件3 2026年西安翻译学院教育教学成果奖申报汇总表.xlsx 】已下载 次 附件【 附件2 西安翻译学院教育教学成果奖（基础教育类）申报书.docx 】已下载 次 附件【 附件5：教学建设项目系统申报流程说明.doc 】已下载 次 " data-s="jwc">
+        <span class="tag" style="--tone:#21997F">教务处</span>
+        <span class="body">
+          <span class="title">关于开展2026年校级教育教学成果奖申报和评选工作的通知</span>
+          <span class="sum">附件【 附件2 西安翻译学院教育教学成果奖（高等教育类）申报书.docx 】已下载 次 附件【 附件4 教学成果奖附录样例（供参考）.pdf…</span>
+        </span>
+      </a>
+  </section>
+
+  <section class="day">
+    <h2><span>11 月 6 日</span><em>2 条</em></h2>
+    <a class="item" href="https://jwc.xafy.edu.cn/info/1831/43794.htm" target="_blank" rel="noopener"
+        data-k="关于开展2027年度本科专业优化调整摸底工作的通知 " data-s="jwc">
+        <span class="tag" style="--tone:#21997F">教务处</span>
+        <span class="body">
+          <span class="title">关于开展2027年度本科专业优化调整摸底工作的通知</span>
+          
+        </span>
+      </a><a class="item" href="https://xgb.xafy.edu.cn/info/1191/9931.htm" target="_blank" rel="noopener"
+        data-k="凝心聚力正学风 聚焦主线强根基——我校召开11月学生工作例会 为复盘开学以来工作进展，统筹安排11月学风建设、纪律教育与安全稳定等重点任务。11月6日上午，我校在1号综合楼三楼会议室四召开11月学生工作例会。党委副书记、副校长、学生工作部部长张恒出席并讲话，学生服务管理中心主任张祥宇主持会议，学生工作部各中心、各学部（院）及相关职能部门负责人参加会议。 会议对本学期全校学生工作开展情况进行全面复盘，系统总结思政教育、日常管理、育人服务等各项工作推进成效，梳理" data-s="xgb">
+        <span class="tag" style="--tone:#E66B3D">学生处</span>
+        <span class="body">
+          <span class="title">凝心聚力正学风 聚焦主线强根基——我校召开11月学生工作例会</span>
+          <span class="sum">为复盘开学以来工作进展，统筹安排11月学风建设、纪律教育与安全稳定等重点任务。11月6日上午，我校在1号综合楼三楼会议室四召开11月学生工作…</span>
+        </span>
+      </a>
+  </section>
+
+  <section class="day">
+    <h2><span>11 月 5 日</span><em>1 条</em></h2>
+    <a class="item" href="https://xgb.xafy.edu.cn/info/1161/9921.htm" target="_blank" rel="noopener"
+        data-k="精准资助暖人心 倾心护航学子路——西译召开秋季学期学生资助工作座谈会 为精准掌握新生成长动态，切实回应学生诉求，扎实落实资助育人工作，11月4日，我校在一站式学生社区召开秋季学期学生资助工作座谈会。会议由学生服务管理中心主任张祥宇主持，党委副书记、副校长、学生工作部部长张恒出席会议。学生服务管理中心资助工作负责人及各学部（院）新生代表参会，以面对面座谈形式宣讲资助政策、倾听学生心声、解答疑问、对接成长需求。 “让无助者有助”是学校坚守不变的育人初心，“爱生如子”是西" data-s="xgb">
+        <span class="tag" style="--tone:#E66B3D">学生处</span>
+        <span class="body">
+          <span class="title">精准资助暖人心 倾心护航学子路——西译召开秋季学期学生资助工作座谈会</span>
+          <span class="sum">为精准掌握新生成长动态，切实回应学生诉求，扎实落实资助育人工作，11月4日，我校在一站式学生社区召开秋季学期学生资助工作座谈会。会议由学生服…</span>
+        </span>
+      </a>
+  </section>
+
+  <section class="day">
+    <h2><span>11 月 3 日</span><em>1 条</em></h2>
+    <a class="item" href="https://jwc.xafy.edu.cn/info/1861/42394.htm" target="_blank" rel="noopener"
+        data-k="关于西部民办高校产教融合联盟更名的声明 " data-s="jwc">
+        <span class="tag" style="--tone:#21997F">教务处</span>
+        <span class="body">
+          <span class="title">关于西部民办高校产教融合联盟更名的声明</span>
+          
+        </span>
+      </a>
+  </section>
+
+  <section class="day">
+    <h2><span>10 月 30 日</span><em>2 条</em></h2>
+    <a class="item" href="https://xgb.xafy.edu.cn/info/1191/9911.htm" target="_blank" rel="noopener"
+        data-k="从“摸清底数”到“全链条发力” 西译召开就业工作专项调研会 10月28日，西安翻译学院就业工作调研座谈会在学校一号综合楼会议室四召开。名誉理事长姚书志出席会议并讲话，党委副书记、副校长张恒主持会议。会议聚焦当前毕业生就业工作中的堵点难点，围绕摸清就业底数、破解现实症结、贯通“招培就”全链条作出部署。 会上，就业创业服务中心主任高晶晶作全校就业创业工作专题汇报，系统梳理校院协同联动、岗位资源拓展、就业育人引导、学生服务保障等方面的工作进展，客观总结阶段性成效" data-s="xgb">
+        <span class="tag" style="--tone:#E66B3D">学生处</span>
+        <span class="body">
+          <span class="title">从“摸清底数”到“全链条发力” 西译召开就业工作专项调研会</span>
+          <span class="sum">10月28日，西安翻译学院就业工作调研座谈会在学校一号综合楼会议室四召开。名誉理事长姚书志出席会议并讲话，党委副书记、副校长张恒主持会议。会…</span>
+        </span>
+      </a><a class="item" href="https://xgb.xafy.edu.cn/info/1141/9941.htm" target="_blank" rel="noopener"
+        data-k="西安翻译学院举办《大学生常见心理问题的识别与干预》专题讲座 为进一步提升同学们心理健康素养，帮助大家学会识别自身与身边同学的心理困扰，掌握科学调适方法，厘清心理求助误区，筑牢校园心理健康防护网，我校于10月29日下午2:30在东区一站式社区开展大学生常见心理问题的识别与干预专题讲座。本次讲座由学生服务管理中心唐翠宁主讲，各社区的楼层长和宿舍心理信息员到场参与学习。 讲座伊始，唐翠宁以两个引人深思的问题开启分享：“你目前的心理状态怎么样？”“遇到不良情绪，你" data-s="xgb">
+        <span class="tag" style="--tone:#E66B3D">学生处</span>
+        <span class="body">
+          <span class="title">西安翻译学院举办《大学生常见心理问题的识别与干预》专题讲座</span>
+          <span class="sum">为进一步提升同学们心理健康素养，帮助大家学会识别自身与身边同学的心理困扰，掌握科学调适方法，厘清心理求助误区，筑牢校园心理健康防护网，我校于…</span>
+        </span>
+      </a>
+  </section>
+
+  <section class="day">
+    <h2><span>10 月 29 日</span><em>1 条</em></h2>
+    <a class="item" href="https://xgb.xafy.edu.cn/info/1141/9881.htm" target="_blank" rel="noopener"
+        data-k="筑牢心理防护线，护航新生新征程 —— 我校完成2026级新生心理健康测评工作 2026年9月——10月，我校有序组织了2026级全体新生开展心理健康测评。新生刚进入校园，面临环境转变、人际磨合、学业规划等多重适应挑战。本次心理普查，既是全面摸排新生心理健康状态、完善心理预警机制的重要抓手，也引导新生主动关注自身心理状态，提升心理调适意识，助力他们尽快适应大学新生活。 为确保心理测评工作顺利开展，大学生心理健康教育与咨询中心在测评前进行了充分的准备工作，并成立了专门的心理测评" data-s="xgb">
+        <span class="tag" style="--tone:#E66B3D">学生处</span>
+        <span class="body">
+          <span class="title">筑牢心理防护线，护航新生新征程 —— 我校完成2026级新生心理健康测评工作</span>
+          <span class="sum">2026年9月——10月，我校有序组织了2026级全体新生开展心理健康测评。新生刚进入校园，面临环境转变、人际磨合、学业规划等多重适应挑战。…</span>
+        </span>
+      </a>
+  </section>
+
+  <section class="day">
+    <h2><span>10 月 28 日</span><em>2 条</em></h2>
+    <a class="item" href="https://jwc.xafy.edu.cn/info/1831/43784.htm" target="_blank" rel="noopener"
+        data-k="关于开展2026年校级产教融合专业群立项申报工作的通知 " data-s="jwc">
+        <span class="tag" style="--tone:#21997F">教务处</span>
+        <span class="body">
+          <span class="title">关于开展2026年校级产教融合专业群立项申报工作的通知</span>
+          
+        </span>
+      </a><a class="item" href="https://jwc.xafy.edu.cn/info/1831/43764.htm" target="_blank" rel="noopener"
+        data-k="关于开展2026年校级教育教学改革研究项目申报工作的通知 附件【 附件1：2025年省教改项目立项指南.pdf 】已下载 次 附件【 附件4：2026年校级教育教学改革研究项目申报汇总表.xlsx 】已下载 次 附件【 附件3：西安翻译学院教育教学改革研究项目立项申报书.docx 】已下载 次 附件【 附件5：教改项目系统申报流程说明.doc 】已下载 次 附件【 .pdf 】已下载 次" data-s="jwc">
+        <span class="tag" style="--tone:#21997F">教务处</span>
+        <span class="body">
+          <span class="title">关于开展2026年校级教育教学改革研究项目申报工作的通知</span>
+          <span class="sum">附件【 附件1：2025年省教改项目立项指南.pdf 】已下载 次 附件【 附件4：2026年校级教育教学改革研究项目申报汇总表.xlsx …</span>
+        </span>
+      </a>
+  </section>
+
+  <section class="day">
+    <h2><span>10 月 26 日</span><em>2 条</em></h2>
+    <a class="item" href="https://jwc.xafy.edu.cn/info/1841/43694.htm" target="_blank" rel="noopener"
+        data-k="关于整理2025-2026学年第二学期试卷清单的通知 " data-s="jwc">
+        <span class="tag" style="--tone:#21997F">教务处</span>
+        <span class="body">
+          <span class="title">关于整理2025-2026学年第二学期试卷清单的通知</span>
+          
+        </span>
+      </a><a class="item" href="https://xgb.xafy.edu.cn/info/1191/9951.htm" target="_blank" rel="noopener"
+        data-k="西安翻译学院召开少数民族学生座谈会 为深入贯彻落实铸牢中华民族共同体意识教育要求，进一步做好少数民族学生教育管理服务工作，及时了解少数民族学生的学习生活状况和实际需求，10月23日下午，我校学生服务管理中心在东一公寓一站式学生社区召开少数民族学生座谈会。会议由少数民族专职辅导员陈忠毅主持，学校统战部、后勤集团教师代表出席会议，来自各学部（院）的25名少数民族学生代表参加座谈。 会上，陈忠毅首先对各位同学的到来表示欢迎，并介绍了本次座" data-s="xgb">
+        <span class="tag" style="--tone:#E66B3D">学生处</span>
+        <span class="body">
+          <span class="title">西安翻译学院召开少数民族学生座谈会</span>
+          <span class="sum">为深入贯彻落实铸牢中华民族共同体意识教育要求，进一步做好少数民族学生教育管理服务工作，及时了解少数民族学生的学习生活状况和实际需求，10月2…</span>
+        </span>
+      </a>
+  </section>
+
+  <section class="day">
+    <h2><span>9 月 23 日</span><em>1 条</em></h2>
+    <a class="item" href="http://www.xafy.edu.cn/info/1092/243991.htm" target="_blank" rel="noopener"
+        data-k="西安翻译学院后勤集团关于2026年国庆节假期值班工作的通知 " data-s="notice">
+        <span class="tag" style="--tone:#9E5CE0">通知公告</span>
+        <span class="body">
+          <span class="title">西安翻译学院后勤集团关于2026年国庆节假期值班工作的通知</span>
+          
+        </span>
+      </a>
+  </section>
+
+  <section class="day">
+    <h2><span>9 月 17 日</span><em>1 条</em></h2>
+    <a class="item" href="https://xgb.xafy.edu.cn/info/1161/9791.htm" target="_blank" rel="noopener"
+        data-k="倾听复盘促成长 实践筑梦启新程——西译召开普华永道专项实习项目学生座谈会 9月16日下午，我校举办“倾听·复盘·成长”普华永道专项实习学生座谈会。党委副书记、副校长张恒，学生服务管理中心主任张祥宇，经济与管理学部党委书记、副部长康邵洋，项目带队老师以及30名参与本次专项实习的学生参加座谈会，会议由张祥宇主任主持。 座谈会上，同学们结合自身实习经历踊跃发言，分享实习期间的所见所思所得。大家谈到，在本次财务岗位实习过程中，真切体会到业财融合的现实意义，财务工作不能局限于基础" data-s="xgb">
+        <span class="tag" style="--tone:#E66B3D">学生处</span>
+        <span class="body">
+          <span class="title">倾听复盘促成长 实践筑梦启新程——西译召开普华永道专项实习项目学生座谈会</span>
+          <span class="sum">9月16日下午，我校举办“倾听·复盘·成长”普华永道专项实习学生座谈会。党委副书记、副校长张恒，学生服务管理中心主任张祥宇，经济与管理学部党…</span>
+        </span>
+      </a>
+  </section>
+
+  <section class="day">
+    <h2><span>9 月 4 日</span><em>1 条</em></h2>
+    <a class="item" href="https://xgb.xafy.edu.cn/info/1161/9811.htm" target="_blank" rel="noopener"
+        data-k="西安翻译学院开展2026年暑期“精准资助基层行”家访活动 为深入落实国家学生资助政策，扎实推进精准资助育人工作开展，我校学生工作部学生服务管理中心于2026年7月至8月组织开展暑期“精准资助基层行”专项家访活动。本次活动由校领导牵头带队，以辅导员与资助工作人员为成员组建多个走访慰问小组，分赴宝鸡、咸阳、渭南、安康、汉中等地，深入经济困难学生家庭开展走访慰问，将学校的关怀与温暖送达学生及家长。 走访过程中，参与教师冒着酷暑逐户走访，与学生及其家长围坐交流。" data-s="xgb">
+        <span class="tag" style="--tone:#E66B3D">学生处</span>
+        <span class="body">
+          <span class="title">西安翻译学院开展2026年暑期“精准资助基层行”家访活动</span>
+          <span class="sum">为深入落实国家学生资助政策，扎实推进精准资助育人工作开展，我校学生工作部学生服务管理中心于2026年7月至8月组织开展暑期“精准资助基层行”…</span>
+        </span>
+      </a>
+  </section>
+
+  <section class="day">
+    <h2><span>8 月 27 日</span><em>1 条</em></h2>
+    <a class="item" href="http://www.xafy.edu.cn/info/1092/242251.htm" target="_blank" rel="noopener"
+        data-k="西安翻译学院算力机房（一期）建设项目招标邀请书 " data-s="notice">
+        <span class="tag" style="--tone:#9E5CE0">通知公告</span>
+        <span class="body">
+          <span class="title">西安翻译学院算力机房（一期）建设项目招标邀请书</span>
+          
+        </span>
+      </a>
+  </section>
+
+  <section class="day">
+    <h2><span>8 月 5 日</span><em>1 条</em></h2>
+    <a class="item" href="https://jwc.xafy.edu.cn/info/1861/41904.htm" target="_blank" rel="noopener"
+        data-k="关于2025年度学科竞赛优秀指导教师奖励的公示 " data-s="jwc">
+        <span class="tag" style="--tone:#21997F">教务处</span>
+        <span class="body">
+          <span class="title">关于2025年度学科竞赛优秀指导教师奖励的公示</span>
+          
+        </span>
+      </a>
+  </section>
+
+  <section class="day">
+    <h2><span>7 月 23 日</span><em>1 条</em></h2>
+    <a class="item" href="http://www.xafy.edu.cn/info/1092/241931.htm" target="_blank" rel="noopener"
+        data-k="西安翻译学院师生翠华山优惠入园通知 全体师生： 为深化我校与西安翠华山旅游发展股份有限公司战略合作，推动校地文旅资源融合发展，落实双方2026年度协同发展合作框架约定，丰富师生课余生活、落实文旅惠民政策，现将2026年翠华山景区面向我校2026级新生、全体在校师生的专属文旅惠民优惠政策通知如下： 一、2026级新生报到季专属文旅惠民政策 适用对象： 2026级西安翻译学院全日制本科、专科新生 有效凭证： 新生录取通知书原件 优惠期限" data-s="notice">
+        <span class="tag" style="--tone:#9E5CE0">通知公告</span>
+        <span class="body">
+          <span class="title">西安翻译学院师生翠华山优惠入园通知</span>
+          <span class="sum">全体师生： 为深化我校与西安翠华山旅游发展股份有限公司战略合作，推动校地文旅资源融合发展，落实双方2026年度协同发展合作框架约定，丰富师生…</span>
+        </span>
+      </a>
+  </section>
+
+  <section class="day">
+    <h2><span>7 月 22 日</span><em>1 条</em></h2>
+    <a class="item" href="http://www.xafy.edu.cn/info/1092/241901.htm" target="_blank" rel="noopener"
+        data-k="关于oa上线规章制度模块的通知 全体教师： 为方便教职工及时掌握学校最新制度规范、工作部署及各类公文内容，切实提升办公与履职规范性，学校已将2026年 发文及规章制度资料 统一上传至oa系统文档中心，可供全校教师随时查阅、学习。现将有关事项通知如下： 本次归档资料主要涵盖以下类别：2026年发文、规章制度（ 教学制度、科研制度、人事制度、财务制度、学生管理制度、党委工作制度、大学治理制度、服务保障制度）、 工作预报、通知公告、领" data-s="notice">
+        <span class="tag" style="--tone:#9E5CE0">通知公告</span>
+        <span class="body">
+          <span class="title">关于OA上线规章制度模块的通知</span>
+          <span class="sum">全体教师： 为方便教职工及时掌握学校最新制度规范、工作部署及各类公文内容，切实提升办公与履职规范性，学校已将2026年 发文及规章制度资料 …</span>
+        </span>
+      </a>
+  </section>
+
+  <section class="day">
+    <h2><span>7 月 20 日</span><em>1 条</em></h2>
+    <a class="item" href="http://www.xafy.edu.cn/info/1092/241321.htm" target="_blank" rel="noopener"
+        data-k="关于2026年暑假期间用印事宜的通知 全体师生： 为规范暑假期间印章使用管理，保障各项工作平稳有序开展，结合学校暑期工作安排，现将暑假期间用印办理相关事宜通知如下： 一、集中办理时间 暑假期间校内用印实行每周集中办理制度，统一办理时间为每周一 09:00—17:00，其余时间不接待现场用印业务，请各位师生合理安排办理时间。 二、用印审批要求 所有用印业务须提前完成线上审批，审批流程未完善、手续不全者不予用印。 1. 教职工：须通过学校" data-s="notice">
+        <span class="tag" style="--tone:#9E5CE0">通知公告</span>
+        <span class="body">
+          <span class="title">关于2026年暑假期间用印事宜的通知</span>
+          <span class="sum">全体师生： 为规范暑假期间印章使用管理，保障各项工作平稳有序开展，结合学校暑期工作安排，现将暑假期间用印办理相关事宜通知如下： 一、集中办理…</span>
+        </span>
+      </a>
+  </section>
+
+  <section class="day">
+    <h2><span>7 月 14 日</span><em>1 条</em></h2>
+    <a class="item" href="http://www.xafy.edu.cn/info/1092/241151.htm" target="_blank" rel="noopener"
+        data-k="西安翻译学院附属洪泽外国语中学2026年优秀教师招聘简章 西安翻译学院附属洪泽外国语中学（洪泽外国语中学）由我校创始人丁祖诒先生于 2000年回乡创办，是全日制民办优质初中。学校依托西安翻译学院优质教育资源与办学底蕴，扎根江苏淮安洪泽湖畔办学二十六载，办学成果丰硕，获评江苏省示范初中、江苏省文明 单位、长三角优质民办校 等多项省级荣誉，稳居淮安市初中教育第一方阵。现公开招聘优秀初中教师 。 公告如下： 一、学校概况 西安翻译学院附属洪泽外国语中学坐落于洪" data-s="notice">
+        <span class="tag" style="--tone:#9E5CE0">通知公告</span>
+        <span class="body">
+          <span class="title">西安翻译学院附属洪泽外国语中学2026年优秀教师招聘简章</span>
+          <span class="sum">西安翻译学院附属洪泽外国语中学（洪泽外国语中学）由我校创始人丁祖诒先生于 2000年回乡创办，是全日制民办优质初中。学校依托西安翻译学院优质…</span>
+        </span>
+      </a>
+  </section>
+
+  <section class="day">
+    <h2><span>7 月 6 日</span><em>1 条</em></h2>
+    <a class="item" href="http://www.xafy.edu.cn/info/1092/240751.htm" target="_blank" rel="noopener"
+        data-k="2026年暑假后勤集团服务保障值班安排 " data-s="notice">
+        <span class="tag" style="--tone:#9E5CE0">通知公告</span>
+        <span class="body">
+          <span class="title">2026年暑假后勤集团服务保障值班安排</span>
+          
+        </span>
+      </a>
+  </section>
+
+  <section class="day">
+    <h2><span>6 月 29 日</span><em>1 条</em></h2>
+    <a class="item" href="http://www.xafy.edu.cn/info/1092/240351.htm" target="_blank" rel="noopener"
+        data-k="西安翻译学院总值班表6月29日-7月19日 " data-s="notice">
+        <span class="tag" style="--tone:#9E5CE0">通知公告</span>
+        <span class="body">
+          <span class="title">西安翻译学院总值班表6月29日-7月19日</span>
+          
+        </span>
+      </a>
+  </section>
+
+  <section class="day">
+    <h2><span>6 月 23 日</span><em>1 条</em></h2>
+    <a class="item" href="http://www.xafy.edu.cn/info/1092/239921.htm" target="_blank" rel="noopener"
+        data-k="关于推报第十五届“挑战杯”中国大学生创业计划竞赛作品的公示 关于 推报 第十五届 “挑战杯”中国大学生创业计划竞赛作品的公示 根据《关于举办第十五届 “挑战杯”中国大学生创业计划竞赛的通知》等相关文件的要求，经过我校2026年“挑战杯”大学生创业计划竞赛、第十三届“挑战杯”陕西省大学生创业计划竞赛复赛和终审决赛的选拔，决定推选我校2件优秀作品参加第十五届“挑战杯”中国大学生创业计划竞赛。 现对我校推报国赛项目名单予以公示。 序号 作 品名 称 项目组别 团" data-s="notice">
+        <span class="tag" style="--tone:#9E5CE0">通知公告</span>
+        <span class="body">
+          <span class="title">关于推报第十五届“挑战杯”中国大学生创业计划竞赛作品的公示</span>
+          <span class="sum">关于 推报 第十五届 “挑战杯”中国大学生创业计划竞赛作品的公示 根据《关于举办第十五届 “挑战杯”中国大学生创业计划竞赛的通知》等相关文件…</span>
+        </span>
+      </a>
+  </section>
+
+  <section class="day">
+    <h2><span>5 月 22 日</span><em>3 条</em></h2>
+    <a class="item" href="https://xgb.xafy.edu.cn/info/1181/9581.htm" target="_blank" rel="noopener"
+        data-k="以赛传红韵 笃行续初心 ——“一站式” 学生社区红色主题知识竞赛圆满举办 为深耕“一站式”学生社区育人阵地，传承红色文脉、厚植青年爱国情怀，5月21日下午，“传承红色基因，赓续红色血脉”一站式红色主题知识竞赛在10号教学楼10t11教室圆满落幕。本次活动由学生处公寓管理与服务中心主办、健康与体育学部承办，学生处公寓管理与服务中心管理员代表、健康与体育学部团委书记赵晓晓莅临活动现场，与参赛学子共同回望百年红色征程、感悟不朽革命精神，推动红色文化扎根校园社区、浸润青年心田。" data-s="xgb">
+        <span class="tag" style="--tone:#E66B3D">学生处</span>
+        <span class="body">
+          <span class="title">以赛传红韵 笃行续初心 ——“一站式” 学生社区红色主题知识竞赛圆满举办</span>
+          <span class="sum">为深耕“一站式”学生社区育人阵地，传承红色文脉、厚植青年爱国情怀，5月21日下午，“传承红色基因，赓续红色血脉”一站式红色主题知识竞赛在10…</span>
+        </span>
+      </a><a class="item" href="https://xgb.xafy.edu.cn/info/1181/9591.htm" target="_blank" rel="noopener"
+        data-k="传承红色精神，筑牢青春信仰|“一站式”学生社区红色主题手抄报比赛圆满落幕 清风送暖，墨香传情。“传承红色精神，筑牢青春信仰” 红色主题手抄报比赛决赛于5月21日下午在东1、东 2公寓温情启幕、圆满落幕。本次赛事由学生处公寓管理与服务中心主办、健康与体育学部承办，学生处公寓管理与服务中心副主任何丽君莅临现场，与青年学子共赴这场红色文化盛宴。比赛以手绘为媒、笔墨为桥，既引导学子深耕红色沃土、厚植爱国情怀，也为同学们搭建了才艺展示平台，有力助推校园红色文化传播与精神文明建设。" data-s="xgb">
+        <span class="tag" style="--tone:#E66B3D">学生处</span>
+        <span class="body">
+          <span class="title">传承红色精神，筑牢青春信仰|“一站式”学生社区红色主题手抄报比赛圆满落幕</span>
+          <span class="sum">清风送暖，墨香传情。“传承红色精神，筑牢青春信仰” 红色主题手抄报比赛决赛于5月21日下午在东1、东 2公寓温情启幕、圆满落幕。本次赛事由学…</span>
+        </span>
+      </a><a class="item" href="https://xgb.xafy.edu.cn/info/1181/9571.htm" target="_blank" rel="noopener"
+        data-k="你的心声，我来倾听——学生处公寓管理与服务中心接待日座谈会顺利召开 为深入落实“以生为本”的服务理念，畅通公寓管理部门与学生的沟通渠道，高效回应、妥善解决学生住宿过程中的急难愁盼问题，5月21日下午15:30，学生处公寓管理与服务中心在东1、东2公寓组织开展学生公寓接待日座谈会。 本次座谈会氛围融洽和谐，紧扣学生日常住宿切身需求，聚焦宿舍设施维修、卫生保洁、住宿安全管理等重点工作展开深入交流。会上，学生代表积极踊跃发言，如实反馈住宿期间遇到的各类实际问题，重点反映" data-s="xgb">
+        <span class="tag" style="--tone:#E66B3D">学生处</span>
+        <span class="body">
+          <span class="title">你的心声，我来倾听——学生处公寓管理与服务中心接待日座谈会顺利召开</span>
+          <span class="sum">为深入落实“以生为本”的服务理念，畅通公寓管理部门与学生的沟通渠道，高效回应、妥善解决学生住宿过程中的急难愁盼问题，5月21日下午15:30…</span>
+        </span>
+      </a>
+  </section>
+
+  </div>
+
+  <p class="empty" id="none" hidden>没有匹配的内容，换个词试试。</p>
+
+  <footer>
+    内容来自 <a href="http://www.xafy.edu.cn/" target="_blank" rel="noopener">学校官网</a>、
+    <a href="https://jwc.xafy.edu.cn/" target="_blank" rel="noopener">教务处</a>、
+    <a href="https://xgb.xafy.edu.cn/" target="_blank" rel="noopener">学生处</a> 的公开页面，
+    只做索引，点击看原文。
+  </footer>
+</div>
+<script>
+  const input = document.getElementById('q');
+  const stat = document.getElementById('stat');
+  const none = document.getElementById('none');
+  const items = [...document.querySelectorAll('.item')];
+  const days = [...document.querySelectorAll('.day')];
+
+  input.addEventListener('input', () => {
+    const term = input.value.trim().toLowerCase();
+    let shown = 0;
+    for (const item of items) {
+      const hit = !term || item.dataset.k.includes(term);
+      item.hidden = !hit;
+      if (hit) shown += 1;
+    }
+    for (const day of days) {
+      const visible = [...day.querySelectorAll('.item')].filter((item) => !item.hidden).length;
+      day.hidden = visible === 0;
+      const count = day.querySelector('h2 em');
+      if (count) count.hidden = Boolean(term);
+    }
+    none.hidden = shown > 0;
+    stat.textContent = term ? `${shown} 条匹配` : '';
+  });
+</script>
+</body>
+</html>
