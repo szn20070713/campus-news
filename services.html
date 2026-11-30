@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D0E12" media="(prefers-color-scheme: dark)">
+<title>西译服务 · 洗浴 接水 洗衣</title>
+<style>
+  :root {
+    --paper:#f5f5f7; --surface:#fff; --ink:#111216; --muted:#8a8f9a;
+    --line:rgba(17,18,22,.08); --accent:#4c66ed;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --paper:#0d0e12; --surface:#181a20; --ink:#f2f3f7; --muted:#8e939e; --line:rgba(255,255,255,.09); }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:-apple-system, system-ui, "PingFang SC", sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap { max-width:560px; margin:0 auto; padding:22px 16px 60px; }
+  header h1 { font-size:24px; margin:0 0 4px; letter-spacing:-.01em; }
+  header p { margin:0; font-size:12px; color:var(--muted); }
+
+  .tabs { display:flex; gap:6px; margin:14px 0 4px; }
+  .tabs a {
+    flex:1; text-align:center; padding:9px 0; border-radius:11px;
+    font-size:14px; text-decoration:none; color:var(--muted); background:var(--surface);
+  }
+  .tabs a.on { color:#fff; background:var(--accent); font-weight:600; }
+
+  .card {
+    margin-top:12px; padding:16px; border-radius:16px; background:var(--surface);
+    display:flex; flex-direction:column; gap:10px;
+  }
+  .card-head { display:flex; align-items:center; gap:10px; }
+  .dot { width:10px; height:10px; border-radius:50%; background:var(--tone); flex:0 0 auto; }
+  .card h2 { font-size:16px; margin:0; font-weight:650; }
+  .app { margin-left:auto; font-size:11px; color:var(--muted); }
+  .steps { margin:0; padding-left:18px; font-size:13.5px; line-height:1.75; color:var(--ink); }
+  .steps li { margin:0; }
+  .tip { font-size:12px; line-height:1.6; color:var(--muted); }
+  .actions { display:flex; gap:8px; }
+  .copy {
+    flex:1; height:38px; border:0; border-radius:10px; font-size:13px;
+    background:color-mix(in srgb, var(--tone) 12%, transparent); color:var(--tone); font-weight:600;
+  }
+  .copy:active { opacity:.7; }
+
+  .note {
+    margin-top:16px; padding:14px 16px; border-radius:14px;
+    background:color-mix(in srgb, var(--accent) 9%, transparent);
+    font-size:12.5px; line-height:1.7; color:var(--ink);
+  }
+  .note b { display:block; margin-bottom:4px; font-size:13px; }
+  footer { margin-top:26px; font-size:11px; color:var(--muted); line-height:1.7; }
+  .toast {
+    position:fixed; left:50%; bottom:40px; transform:translateX(-50%);
+    background:rgba(20,20,24,.9); color:#fff; font-size:13px;
+    padding:9px 16px; border-radius:20px; opacity:0; transition:opacity .2s;
+    pointer-events:none;
+  }
+  .toast.on { opacity:1; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>西译服务</h1>
+    <p>洗澡、接水、洗衣、电费，入口都在这一页</p>
+  </header>
+
+  <nav class="tabs">
+    <a href="./">快讯</a>
+    <a class="on" href="./services.html">服务</a>
+  </nav>
+
+  <section class="card" style="--tone:#4C66ED">
+    <div class="card-head">
+      <span class="dot"></span>
+      <h2>洗澡</h2>
+      <span class="app">完美校园</span>
+    </div>
+    <ol class="steps">
+      <li>微信搜「完美校园」，用学号登录</li>
+      <li>先看校园卡余额，不够在里面直接充</li>
+      <li>进浴室插卡或按机身提示操作</li>
+    </ol>
+    <p class="tip">余额不足是最常见的“洗到一半没热水”。进去先看一眼余额，比什么都强。</p>
+    <div class="actions">
+      <button class="copy" data-copy="完美校园">复制「完美校园」</button>
+    </div>
+  </section>
+
+  <section class="card" style="--tone:#21997F">
+    <div class="card-head">
+      <span class="dot"></span>
+      <h2>接水</h2>
+      <span class="app">天猫校园</span>
+    </div>
+    <ol class="steps">
+      <li>微信搜「天猫校园」，首页找「饮水」</li>
+      <li>扫机身二维码，或输入设备编号</li>
+      <li>选水温，付款，接水</li>
+    </ol>
+    <p class="tip">每栋楼的机器型号不一定一样，认准机身上贴的那张码，别扫错楼层。</p>
+    <div class="actions">
+      <button class="copy" data-copy="天猫校园">复制「天猫校园」</button>
+    </div>
+  </section>
+
+  <section class="card" style="--tone:#E66B3D">
+    <div class="card-head">
+      <span class="dot"></span>
+      <h2>洗衣</h2>
+      <span class="app">浣熊先生</span>
+    </div>
+    <ol class="steps">
+      <li>微信搜「浣熊先生」，绑定所在楼栋</li>
+      <li>选空闲机器，微信或支付宝付款</li>
+      <li>到点去取，别占着机器</li>
+    </ol>
+    <p class="tip">晚上九点后是高峰，想洗就早点。衣服洗完不取，下一楼的人会骂人。</p>
+    <div class="actions">
+      <button class="copy" data-copy="浣熊先生">复制「浣熊先生」</button>
+    </div>
+  </section>
+
+  <section class="card" style="--tone:#9E5CE0">
+    <div class="card-head">
+      <span class="dot"></span>
+      <h2>电费</h2>
+      <span class="app">完美校园</span>
+    </div>
+    <ol class="steps">
+      <li>打开「完美校园」，找「缴费」或「电费」</li>
+      <li>选楼栋和房间号，输入金额</li>
+      <li>付完等一两分钟，看电表有没有跳</li>
+    </ol>
+    <p class="tip">各校的电费入口位置不一样，找不到就在「全部服务」里翻；余额见底会直接断电，别等到黑。</p>
+    <div class="actions">
+      <button class="copy" data-copy="完美校园">复制「完美校园」</button>
+    </div>
+  </section>
+
+  <div class="note">
+    <b>为什么这里不能直接付款</b>
+    这些设备属于第三方服务商，钱只能付给他们自己的小程序。网页帮不了你付，但能让你少翻三个小程序。
+  </div>
+
+  <footer>
+    入口名称由同学提供，页面只做索引；价格、营业时间以各家小程序里显示的为准。<br>
+    发现写错了或者有新的入口，告诉站长改。
+  </footer>
+</div>
+
+<div class="toast" id="toast">已复制</div>
+
+<script>
+  const toast = document.getElementById('toast');
+
+  async function copy(text) {
+    try {
+      await navigator.clipboard.writeText(text);
+    } catch {
+      const area = document.createElement('textarea');
+      area.value = text;
+      document.body.appendChild(area);
+      area.select();
+      document.execCommand('copy');
+      area.remove();
+    }
+    toast.textContent = '已复制「' + text + '」，去微信搜一下';
+    toast.classList.add('on');
+    clearTimeout(window.__t);
+    window.__t = setTimeout(() => toast.classList.remove('on'), 1800);
+  }
+
+  document.querySelectorAll('.copy').forEach((button) => {
+    button.addEventListener('click', () => copy(button.dataset.copy));
+  });
+</script>
+</body>
+</html>
