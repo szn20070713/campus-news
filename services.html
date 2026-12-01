@@ -64,6 +64,18 @@
     pointer-events:none;
   }
   .toast.on { opacity:1; }
+
+  .hint {
+    margin:14px 0 0; padding:12px 14px; border-radius:13px; font-size:13px; line-height:1.6;
+    background:color-mix(in srgb, var(--accent) 10%, transparent); color:var(--ink);
+  }
+  .hint b { color:var(--accent); }
+  .badge {
+    margin-left:8px; font-size:10.5px; font-weight:600; padding:2px 7px; border-radius:6px;
+    background:color-mix(in srgb, var(--tone) 14%, transparent); color:var(--tone);
+    display:none;
+  }
+  .badge.on { display:inline-block; }
 </style>
 </head>
 <body>
@@ -73,15 +85,15 @@
     <p>洗澡、接水、洗衣、电费，入口都在这一页</p>
   </header>
 
-  <nav class="tabs">
-    <a href="./">快讯</a>
-    <a class="on" href="./services.html">服务</a>
-  </nav>
 
-  <section class="card" style="--tone:#4C66ED">
+  <p class="hint" id="hint">正在按时间推荐…</p>
+
+  <div id="cards">
+
+  <section class="card" data-key="bath" style="--tone:#4C66ED">
     <div class="card-head">
       <span class="dot"></span>
-      <h2>洗澡</h2>
+      <h2>洗澡</h2><span class="badge" data-badge></span>
       <span class="app">完美校园</span>
     </div>
     <ol class="steps">
@@ -95,44 +107,44 @@
     </div>
   </section>
 
-  <section class="card" style="--tone:#21997F">
+  <section class="card" data-key="water" style="--tone:#21997F">
     <div class="card-head">
       <span class="dot"></span>
-      <h2>接水</h2>
+      <h2>接水</h2><span class="badge" data-badge></span>
       <span class="app">天猫校园</span>
     </div>
     <ol class="steps">
-      <li>微信搜「天猫校园」，首页找「饮水」</li>
-      <li>扫机身二维码，或输入设备编号</li>
-      <li>选水温，付款，接水</li>
+      <li>装「天猫校园」<b>App</b>，用手机号登录（小程序不行）</li>
+      <li>首页进「校园饮水」，绑定学校和水卡</li>
+      <li>站到机器前，用 App 扫<b>屏幕上的动态码</b></li>
     </ol>
-    <p class="tip">每栋楼的机器型号不一定一样，认准机身上贴的那张码，别扫错楼层。</p>
+    <p class="tip">屏幕上的码每次都不一样，停留太久会失效，重扫一次就行；没网的时候机器不出码。</p>
     <div class="actions">
       <button class="copy" data-copy="天猫校园">复制「天猫校园」</button>
     </div>
   </section>
 
-  <section class="card" style="--tone:#E66B3D">
+  <section class="card" data-key="laundry" style="--tone:#E66B3D">
     <div class="card-head">
       <span class="dot"></span>
-      <h2>洗衣</h2>
-      <span class="app">浣熊先生</span>
+      <h2>洗衣</h2><span class="badge" data-badge></span>
+      <span class="app">浣熊洗衣</span>
     </div>
     <ol class="steps">
-      <li>微信搜「浣熊先生」，绑定所在楼栋</li>
-      <li>选空闲机器，微信或支付宝付款</li>
-      <li>到点去取，别占着机器</li>
+      <li>装「浣熊洗衣」App，或用它的小程序，手机号登录</li>
+      <li>扫机身贴纸上的<b>条形码</b>（HA 开头），也可以直接输编号</li>
+      <li>选模式，付款，开洗</li>
     </ol>
-    <p class="tip">晚上九点后是高峰，想洗就早点。衣服洗完不取，下一楼的人会骂人。</p>
+    <p class="tip">每台机器一个编号，记住自己楼层那台的会更快。晚上九点后是高峰，洗完赶紧取。</p>
     <div class="actions">
-      <button class="copy" data-copy="浣熊先生">复制「浣熊先生」</button>
+      <button class="copy" data-copy="浣熊洗衣">复制「浣熊洗衣」</button>
     </div>
   </section>
 
-  <section class="card" style="--tone:#9E5CE0">
+  <section class="card" data-key="power" style="--tone:#9E5CE0">
     <div class="card-head">
       <span class="dot"></span>
-      <h2>电费</h2>
+      <h2>电费</h2><span class="badge" data-badge></span>
       <span class="app">完美校园</span>
     </div>
     <ol class="steps">
@@ -145,6 +157,13 @@
       <button class="copy" data-copy="完美校园">复制「完美校园」</button>
     </div>
   </section>
+
+  </div>
+
+  <div class="note">
+    <b>为什么页面上没有二维码</b>
+    饮水机屏幕上的是<b>动态码</b>，每次使用重新生成；洗衣机的条形码是那一台机器的编号，只能在自己的 App 里扫。所以入口没法做成一张固定图片。
+  </div>
 
   <div class="note">
     <b>为什么这里不能直接付款</b>
@@ -161,8 +180,62 @@
 
 <script>
   const toast = document.getElementById('toast');
+  const hint = document.getElementById('hint');
+  const cardsBox = document.getElementById('cards');
+  const cards = [...cardsBox.querySelectorAll('.card')];
+  const original = cards.slice();
 
-  async function copy(text) {
+  const LABEL = { bath: '洗澡', water: '接水', laundry: '洗衣', power: '电费' };
+
+  function load() {
+    try { return JSON.parse(localStorage.getItem('xyz-services') || '{}'); }
+    catch { return {}; }
+  }
+  function save(data) {
+    try { localStorage.setItem('xyz-services', JSON.stringify(data)); } catch {}
+  }
+  const stats = load();
+
+  function recommendKey(hour) {
+    if (hour >= 6 && hour < 10) return 'water';
+    if (hour >= 10 && hour < 12) return 'water';
+    if (hour >= 12 && hour < 17) return 'laundry';
+    if (hour >= 17 && hour < 23) return 'bath';
+    if (hour >= 23 || hour < 2) return 'laundry';
+    return 'water';
+  }
+
+  function renderHint() {
+    const now = new Date();
+    const key = recommendKey(now.getHours());
+    const used = Object.entries(stats).sort((a, b) => b[1] - a[1])[0];
+    let text = '现在 ' + String(now.getHours()).padStart(2, '0') + ' 点，这个点常用的是 <b>' + LABEL[key] + '</b>。';
+    if (used && stats[used[0]] > 0) {
+      text += '你最近点得最多的是 <b>' + LABEL[used[0]] + '</b>，已经给你放到最上面了。';
+    } else {
+      text += '点一次下面的按钮，下次会自动排到前面。';
+    }
+    hint.innerHTML = text;
+  }
+
+  function renderOrder() {
+    const ranked = original.slice().sort((a, b) => {
+      const d = (stats[b.dataset.key] || 0) - (stats[a.dataset.key] || 0);
+      return d || original.indexOf(a) - original.indexOf(b);
+    });
+    ranked.forEach((card) => {
+      cardsBox.appendChild(card);
+      const badge = card.querySelector('[data-badge]');
+      if ((stats[card.dataset.key] || 0) > 0 && ranked[0] === card) {
+        badge.textContent = '常用';
+        badge.classList.add('on');
+      } else {
+        badge.classList.remove('on');
+      }
+    });
+  }
+
+  async function copy(text, key) {
     try {
       await navigator.clipboard.writeText(text);
     } catch {
@@ -177,11 +250,23 @@
     toast.classList.add('on');
     clearTimeout(window.__t);
     window.__t = setTimeout(() => toast.classList.remove('on'), 1800);
+
+    if (key) {
+      stats[key] = (stats[key] || 0) + 1;
+      save(stats);
+      renderOrder();
+      renderHint();
+    }
   }
 
   document.querySelectorAll('.copy').forEach((button) => {
-    button.addEventListener('click', () => copy(button.dataset.copy));
+    const key = button.closest('.card').dataset.key;
+    button.addEventListener('click', () => copy(button.dataset.copy, key));
   });
+
+  renderOrder();
+  renderHint();
+  setInterval(renderHint, 60000);
 </script>
 </body>
 </html>
